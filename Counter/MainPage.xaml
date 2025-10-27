@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Witaj w apilkacji!"
+                FontSize="22"
+                FontAttributes="Bold"/>
+            
+            <Label 
+                x:Name="CounterBtn"
+                Text="0"
+                FontSize="40"/>
+            
+            <Button 
+                x:Name="CounterSubBtn"
+                Text="-"
+                SemanticProperties.Hint="Odejmowanie"
+                Clicked="OnCounterSub"
+                HorizontalOptions="Fill"/>
+            
+            <Button 
+                x:Name="CounterAddBtn"
+                Text="+"
+                SemanticProperties.Hint="Dodawanie"
+                Clicked="OnCounterAdded"
+                HorizontalOptions="Fill"/>
+            
+            </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
